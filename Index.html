@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toko Asuransi Online | Petrus Jakub</title>
+  <meta name="description" content="Beli polis asuransi jiwa, kesehatan, mobil, rumah, travel & lainnya — langsung via WhatsApp!">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#1e40af' } } } }
+  </script>
+  <style>
+    .floating-wa {
+      position: fixed; bottom: 24px; right: 24px; z-index: 50;
+      background-color: #25D366; color: white; width: 60px; height: 60px;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4); font-size: 28px;
+      transition: transform 0.2s;
+    }
+    .floating-wa:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-40">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold">PJ</div>
+        <span class="font-bold text-lg">Toko Asuransi Online</span>
+      </div>
+      <a href="https://wa.me/628567810321" class="text-green-600 md:hidden">
+        <i class="fab fa-whatsapp text-2xl"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-16 bg-gradient-to-r from-blue-50 to-indigo-50 text-center">
+    <div class="container mx-auto px-4 max-w-3xl">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+        Toko Asuransi Online
+      </h1>
+      <p class="text-gray-600 text-lg mb-8">
+        Pilih polis asuransi terbaik untuk Anda — langsung konsultasi & beli via WhatsApp!
+      </p>
+      <a href="https://wa.me/628567810321" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg flex items-center justify-center gap-2 shadow-lg inline-block">
+        <i class="fab fa-whatsapp"></i> Chat via WA Sekarang
+      </a>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-2xl font-bold text-center mb-12">Produk Asuransi Kami</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- Daftar Produk (dengan link ke halaman detail) -->
+        <a href="produk/asuransi-jiwa.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Jiwa</h3>
+        </a>
+        <a href="produk/asuransi-kesehatan.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Kesehatan</h3>
+        </a>
+        <a href="produk/asuransi-mobil.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Mobil</h3>
+        </a>
+        <a href="produk/asuransi-rumah.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Rumah</h3>
+        </a>
+        <a href="produk/asuransi-travel.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Travel</h3>
+        </a>
+        <a href="produk/asuransi-motor.html" class="block bg-gray-50 p-6 rounded-xl border hover:shadow-md transition">
+          <h3 class="font-bold text-lg text-gray-800">Asuransi Motor</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+      <p>© 2025 Toko Asuransi Online</p>
+      <p class="mt-1">Dilayani oleh <strong>Petrus Jakub</strong> — Agen Asuransi</p>
+      <p class="mt-2">
+        <a href="https://instagram.com/petrusjakub" class="text-blue-300 hover:underline">@petrusjakub</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/628567810321" class="floating-wa" aria-label="Chat via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</body>
+</html>
